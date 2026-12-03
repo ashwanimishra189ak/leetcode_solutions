@@ -1,0 +1,22 @@
+# LeetCode Solutions
+
+A structured collection of my Data Structures & Algorithms (DSA) practice on [LeetCode](https://leetcode.com/), automatically synced via [LeetHub](https://github.com/raphaelheinz/LeetHub-v2) alongside manual notes and optimizations.
+
+## Languages & Tools
+- **Languages:** C++, Java, Python
+- **Sync & Workflow:** LeetHub, Git, VS Code
+
+## Progress Overview
+
+| # | Problem | Difficulty | Key Pattern / Approach | Time | Space | Solution |
+| :- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | One-pass Hash Map | $O(n)$ | $O(n)$ | [Folder](./0001-two-sum) |
+
+## Repository Structure
+
+```text
+leetcode_solutions/
+├── 0001-two-sum/
+│   ├── README.md
+│   └── ...
+└── README.md
