@@ -37,4 +37,12 @@ leetcode_solutions/
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0002-add-two-numbers) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
