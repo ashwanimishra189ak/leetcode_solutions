@@ -51,4 +51,9 @@ leetcode_solutions/
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0010-regular-expression-matching) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Array
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->
