@@ -41,11 +41,13 @@ leetcode_solutions/
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0010-regular-expression-matching) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -55,6 +57,7 @@ leetcode_solutions/
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Enumeration
