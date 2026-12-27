@@ -38,6 +38,7 @@ leetcode_solutions/
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0002-add-two-numbers) |
+| [3894-traffic-signal-color](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -49,6 +50,7 @@ leetcode_solutions/
 | [0010-regular-expression-matching](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0010-regular-expression-matching) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -64,4 +66,8 @@ leetcode_solutions/
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
