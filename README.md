@@ -59,6 +59,7 @@ leetcode_solutions/
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -70,4 +71,24 @@ leetcode_solutions/
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/3894-traffic-signal-color) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
