@@ -91,4 +91,12 @@ leetcode_solutions/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ashwanimishra189ak/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
